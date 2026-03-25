@@ -1,0 +1,170 @@
+/* style.css */
+*{
+  gap: 10px;
+}
+.top {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.cards {
+  justify-content: center;
+}
+
+body {
+  background-color: #062C1E;
+  display: flex;
+  justify-content: center;
+}
+
+.hero {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.content {
+  width: 100%;
+  max-width: 900px;
+  text-align: center;
+}
+body {
+  background-color: #062C1E;
+}
+
+.social div {
+  color: white;
+}
+
+.social div i {
+  color: white;
+}
+
+.social-link {
+  display: block;
+  color: white;
+  text-decoration: none;
+}
+
+.social a {
+  color: white;
+  text-decoration: none;
+}
+
+.social a:hover {
+  opacity: 0.7;
+}
+
+/* BIO */
+.bio {
+  background: rgba(255, 255, 255, 0.3);
+  padding: 15px;
+  border-radius: 10px;
+  max-width: 600px;
+}
+.h4{
+  background-color: #ffffff;
+}
+.bio h4 {
+  margin-bottom: 8px;
+  
+}
+
+.bio p {
+  font-size: 12px;
+  line-height: 1.4;
+  
+}
+
+/* HERO */
+
+.profile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.profile h3 {
+  color: white;
+  margin-top: 10px;
+}
+
+.profile img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #ffffff;
+}
+
+h1 {
+  font-size: 140px;
+  font-weight: 800;
+  color: #f4c21b;
+  line-height: 1;
+}
+
+p {
+  color: #ffffff;
+  font-size: 26px;
+  margin-bottom: 50px;
+}
+
+.cards {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  margin-bottom: 60px;
+}
+
+.card {
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: 0 25px 60px rgba(#062C1E);
+}
+
+.left-card {
+  width: 350px;
+  height: 500px;
+}
+
+.right-card {
+  width: 420px;
+  height: 500px;
+}
+
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.contact {
+  font-size: 22px;
+  color: #0b5f00;
+  opacity: 0.9;
+}
+
+@media (max-width: 900px) {
+  .top {
+    flex-direction: column;
+  }
+
+  h1 {
+    font-size: 70px;
+  }
+
+  .cards {
+    flex-direction: column;
+  }
+
+  .left-card, .right-card {
+    width: 90%;
+    height: auto;
+  }
+
+
+
+
+}
